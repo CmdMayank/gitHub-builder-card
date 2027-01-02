@@ -1,6 +1,3 @@
-// Builder Card
-// Enter a GitHub username -> profile, top repos, main languages, recent activity.
-// No backend: the browser calls the public GitHub REST API directly.
 
 const API = "https://api.github.com";
 
